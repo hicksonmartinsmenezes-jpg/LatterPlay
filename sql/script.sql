@@ -1,0 +1,7 @@
+-- SCRIPT DO BANCO latterplay
+-- - Criar o banco e usar.
+-- - usuario: id, nome, email (unico), senha, tipo.
+-- - genero: id, nome.
+-- - jogo: id, titulo, ano, descricao, id_genero (FK).
+-- - avaliacao: id, id_usuario (FK), id_jogo (FK), nota, comentario, status, data.
+-- - Inserts iniciais: um usuario admin e alguns generos (os generos sao cadastrados aqui).
